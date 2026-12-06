@@ -16,7 +16,7 @@
             <mxPoint x="721" y="1372" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oKypgKVnRw2Zu3j054SL-1" edge="1" parent="1" source="6c75je89f1_Wy8KfSXwP-20" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=5;sketch=1;curveFitting=1;jiggle=2;" target="GB91tYcZDOVBkmcf6rYK-8" value="">
+        <mxCell id="oKypgKVnRw2Zu3j054SL-1" edge="1" parent="1" source="GkkZgiXeQc9Gm0APtSh3-62" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=5;sketch=1;curveFitting=1;jiggle=2;" target="GB91tYcZDOVBkmcf6rYK-8" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <mxPoint x="38" y="1450" as="sourcePoint" />
             <mxPoint x="125" y="1450" as="targetPoint" />
@@ -1479,8 +1479,11 @@
         <mxCell id="GB91tYcZDOVBkmcf6rYK-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;sketch=1;curveFitting=1;jiggle=2;" value="宣誓" vertex="1">
           <mxGeometry height="60" width="100" x="570.5" y="1669" as="geometry" />
         </mxCell>
+        <mxCell id="MDsRFoMXIJriGfQzCGCO-4" edge="1" parent="1" source="GB91tYcZDOVBkmcf6rYK-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MDsRFoMXIJriGfQzCGCO-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="GB91tYcZDOVBkmcf6rYK-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#dae8fc;strokeColor=#6c8ebf;sketch=1;curveFitting=1;jiggle=2;gradientColor=#7ea6e0;" value="&lt;div&gt;神界：原罪2&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="153.87" x="118" y="1534" as="geometry" />
+          <mxGeometry height="60" width="97.5" x="146.19" y="1534" as="geometry" />
         </mxCell>
         <mxCell id="GB91tYcZDOVBkmcf6rYK-11" edge="1" parent="1" source="GB91tYcZDOVBkmcf6rYK-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;sketch=1;curveFitting=1;jiggle=2;" target="GB91tYcZDOVBkmcf6rYK-9">
           <mxGeometry relative="1" as="geometry" />
@@ -1562,9 +1565,6 @@
         </mxCell>
         <mxCell id="9QNg_5pIrtTCweNKmmJd-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="怪物猎人" vertex="1">
           <mxGeometry height="60" width="120" x="-4003" y="2741.5" as="geometry" />
-        </mxCell>
-        <mxCell id="GkkZgiXeQc9Gm0APtSh3-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="&lt;div&gt;神界：原罪&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="153.87" x="118" y="1331.99" as="geometry" />
         </mxCell>
         <mxCell id="6c75je89f1_Wy8KfSXwP-15" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#ffcccc;strokeColor=#36393d;sketch=1;curveFitting=1;jiggle=2;" value="1993年" vertex="1">
           <mxGeometry height="20.5" width="50" x="434" y="777" as="geometry" />
@@ -2212,7 +2212,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="MREdYwIpoeJntTnUXS2x-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;div&gt;行尸走肉（Telltale）&lt;/div&gt;&lt;div&gt;（互动电影里程碑）&lt;/div&gt;" vertex="1">
-          <mxGeometry height="59.5" width="141.5" x="228.25" y="1809" as="geometry" />
+          <mxGeometry height="59.5" width="141.5" x="228.25" y="1853" as="geometry" />
         </mxCell>
         <mxCell id="MREdYwIpoeJntTnUXS2x-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;" value="&lt;div&gt;我们身边的狼&lt;/div&gt;&lt;div&gt;奇异人生&lt;/div&gt;&lt;div&gt;肯塔基零号公路&lt;/div&gt;&lt;div&gt;Oxenfree&lt;/div&gt;&lt;div&gt;超英派遣中心&lt;/div&gt;&lt;div&gt;Pentiment&lt;/div&gt;&lt;div&gt;日落黄昏时&lt;/div&gt;&lt;div&gt;The Council&lt;/div&gt;&lt;div&gt;This Bed We Made&lt;/div&gt;&lt;div&gt;圣殿春秋&lt;/div&gt;&lt;div&gt;极圈以南&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;看火人&lt;/div&gt;&lt;div&gt;无敌号&lt;/div&gt;&lt;div&gt;致命频率&lt;/div&gt;" vertex="1">
           <mxGeometry height="268" width="141.5" x="228.25" y="1949" as="geometry" />
@@ -2234,6 +2234,18 @@
             <mxGeometry height="60" width="120" x="-2306" y="2833.25" as="geometry" />
           </mxCell>
         </UserObject>
+        <mxCell id="MDsRFoMXIJriGfQzCGCO-1" edge="1" parent="1" source="6c75je89f1_Wy8KfSXwP-20" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=5;sketch=1;curveFitting=1;jiggle=2;" target="GkkZgiXeQc9Gm0APtSh3-62" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="31" y="1362" as="sourcePoint" />
+            <mxPoint x="711" y="1362" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GkkZgiXeQc9Gm0APtSh3-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;sketch=1;curveFitting=1;jiggle=2;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" value="&lt;div&gt;神界：原罪&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="93" x="148.44" y="1331.99" as="geometry" />
+        </mxCell>
+        <mxCell id="MDsRFoMXIJriGfQzCGCO-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#dae8fc;strokeColor=#6c8ebf;sketch=1;curveFitting=1;jiggle=2;gradientColor=#7ea6e0;" value="&lt;div&gt;神界&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="97.5" x="146.19" y="1669" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
